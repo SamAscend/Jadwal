@@ -1,0 +1,11 @@
+{
+  "schedule": [
+    { "id": "s1", "day": "Senin", "Status": "Call" },
+    { "id": "s2", "day": "Selasa", "Status": "Empty" },
+    { "id": "s3", "day": "Rabu", "Status": "Call"   },
+    { "id": "s4", "day": "Kamis", "Status": "Empty"  },
+    { "id": "s5", "day": "Jumat", "Status": "Call"  },
+    { "id": "s6", "day": "Sabtu", "Status": "Call"  },
+    { "id": "s7", "day": "Minggu", "Status": "Empty" }
+  ]
+}
