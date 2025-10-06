@@ -27,7 +27,7 @@
     </div>
   </header>
 
-  <main class="max-w-4xl mx-auto px-6 pb-24">
+  <main class="max-w-4xl mx-auto px-6 pb-24 space-y-6">
     <section class="glass-card p-6 rounded-2xl shadow-xl">
       <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <div>
@@ -41,13 +41,13 @@
       </div>
     </section>
 
-    <section class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
-      <div class="glass-card p-6 rounded-2xl shadow-xl">
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="glass-card p-6 rounded-2xl shadow-xl flex flex-col">
         <div class="flex items-center justify-between mb-4">
           <h3 class="text-lg font-semibold">Daftar Jadwal Mingguan</h3>
-          <button id="importBtn" class="text-sm px-3 py-1 rounded-lg border border-white/10">Reset</button>
+          <button id="importBtn" class="text-sm px-3 py-1 rounded-lg border border-white/10 hover:bg-white/10">Reset</button>
         </div>
-        <div id="scheduleList" class="space-y-3"></div>
+        <div id="scheduleList" class="space-y-3 flex-1 overflow-y-auto"></div>
         <div class="mt-4 text-center">
           <button id="addOpenBtn" class="bg-white text-black px-4 py-2 rounded-lg shadow hover:scale-105 transition">+ Tambah Jadwal</button>
         </div>
@@ -56,11 +56,6 @@
       <div class="glass-card p-6 rounded-2xl shadow-xl flex flex-col gap-4">
         <div>
           <h3 class="text-lg font-semibold">Fitur & Kontrol</h3>
-          <ul class="text-sm text-gray-300 mt-2 list-inside list-disc space-y-1">
-            <li>Countdown realtime</li>
-            <li>Animasi kucing</li>
-            <li>Background artistik</li>
-          </ul>
         </div>
         <div>
           <h4 class="text-sm text-gray-400">Quote Romantis</h4>
@@ -68,9 +63,8 @@
         </div>
         <div class="flex items-center gap-3">
           <input id="searchInput" type="text" placeholder="Cari hari / catatan..." class="flex-1 bg-transparent border border-white/10 rounded-lg px-3 py-2 placeholder:text-gray-400" />
-          <button id="searchBtn" class="px-3 py-2 rounded-lg border border-white/10">🔍</button>
+          <button id="searchBtn" class="px-3 py-2 rounded-lg border border-white/10 hover:bg-white/10">🔍</button>
         </div>
-        <div class="mt-2 text-sm text-gray-400">Klik jadwal untuk edit / hapus</div>
       </div>
     </section>
   </main>
@@ -92,8 +86,11 @@
     </form>
   </div>
 
-  <div id="catMount"></div>
-  <audio id="bgMusic" loop><source src="assets/music.mp3" type="audio/mpeg" /></audio>
+  <div id="catMount" class="cat-wrap"></div>
+  <audio id="bgMusic" loop>
+    <source src="assets/music.mp3" type="audio/mpeg" />
+  </audio>
+
   <script type="module" src="cat.js"></script>
   <script src="script.js"></script>
 </body>
